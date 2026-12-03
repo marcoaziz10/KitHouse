@@ -1,0 +1,145 @@
+/* DEVELOPER: Marco Aziz, IS117-003, Fall 2026 */
+/* home.css - extra styles used only on the home page so it looks
+   different from the interior pages */
+
+/* ---------- Hero (jumbotron) ---------- */
+.hero {
+  background-color: var(--kh-green);
+  color: #ffffff;
+  padding: 56px 0;
+  border-bottom: 6px solid var(--kh-cream);
+}
+
+.hero h1 {
+  color: var(--kh-cream);
+  font-size: 2.8em;
+}
+
+.hero p {
+  font-size: 1.15em;
+  margin-bottom: 24px;
+}
+
+.hero img {
+  border-radius: 16px;
+}
+
+.btn-cream {
+  background-color: var(--kh-cream);
+  color: var(--kh-green);
+  font-weight: bold;
+  border: none;
+  padding: 10px 22px;
+  margin: 0 8px 8px 0;
+}
+
+.btn-cream:hover,
+.btn-cream:focus {
+  background-color: #ffffff;
+  color: var(--kh-green);
+}
+
+.btn-outline-light {
+  font-weight: bold;
+  padding: 10px 22px;
+  margin: 0 8px 8px 0;
+}
+
+/* ---------- Home sections ---------- */
+.home-section {
+  padding: 48px 0;
+}
+
+.home-section h2 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.section-sub {
+  text-align: center;
+  color: #4b5a53;
+  margin-bottom: 32px;
+}
+
+.alt-bg {
+  background-color: #ffffff;
+  border-top: 1px solid #ddd5c6;
+  border-bottom: 1px solid #ddd5c6;
+}
+
+/* ---------- Cards ---------- */
+.kh-card {
+  border: 2px solid #ddd5c6;
+  border-radius: 12px;
+}
+
+.kh-card:hover {
+  border-color: var(--kh-green-mid);
+}
+
+.kh-card .card-title {
+  color: var(--kh-green);
+  font-weight: bold;
+}
+
+.kh-card .card-footer {
+  background-color: #ffffff;
+  border-top: none;
+  padding-bottom: 18px;
+}
+
+/* ---------- Why shop with us (float) ---------- */
+.why-img {
+  float: right;
+  width: 30%;
+  max-width: 260px;
+  margin: 0 0 15px 25px;
+  border-radius: 10px;
+  border: 1px solid #ddd5c6;
+}
+
+.why-box::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* ---------- Email sign up (call to action) ---------- */
+.signup {
+  background-color: var(--kh-cream);
+  border-top: 5px solid var(--kh-green);
+  padding: 40px 0;
+  text-align: center;
+}
+
+.signup h2 {
+  color: var(--kh-green);
+}
+
+.signup form {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* ---------- Media query for small phones ---------- */
+@media only screen and (max-width: 576px) {
+  .hero {
+    padding: 32px 0;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 1.9em;
+  }
+
+  .hero img {
+    margin-top: 24px;
+  }
+
+  .why-img {
+    float: none;
+    display: block;
+    width: 70%;
+    margin: 0 auto 15px auto;
+  }
+}

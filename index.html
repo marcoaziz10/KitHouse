@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Marco Aziz, IS117-003, Fall 2026 -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | KitHouse</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <!-- my styles -->
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/home.css">
+</head>
+<!-- d-flex, flex-column and min-vh-100 make the sticky footer work -->
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- ===== Header: logo, tag line, search box and cart ===== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="row align-items-center g-2">
+        <div class="col-12 col-md-5">
+          <!-- the logo takes you back to the home page -->
+          <a href="index.html" class="logo">
+            <img src="images/kithouse-logo.png" alt="KitHouse logo">
+            <span class="logo-name align-middle">KitHouse</span>
+          </a>
+          <p class="tagline">Real kits from the clubs and countries you love</p>
+        </div>
+        <div class="col-8 col-md-5">
+          <form class="d-flex">
+            <input class="form-control me-2" type="search" placeholder="Search jerseys" aria-label="Search jerseys">
+            <button class="btn btn-kh" type="button">Search</button>
+          </form>
+        </div>
+        <div class="col-4 col-md-2 text-end">
+          <span class="cart text-nowrap">&#128722; Cart (0)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Navigation bar (Bootstrap collapses it into a menu button on small screens) ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+    <div class="container">
+      <span class="menu-label d-lg-none">Menu</span>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="shop.html">All Jerseys</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="club-jerseys.html">Club Jerseys</a></li>
+              <li><a class="dropdown-item" href="national-team-jerseys.html">National Team Jerseys</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="new-releases.html">New Releases</a></li>
+          <li class="nav-item"><a class="nav-link" href="sale.html">Sale</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ===== Hero / jumbotron ===== -->
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-md-6">
+            <h1>Rep Your Club. Rep Your Country.</h1>
+            <p>Welcome to KitHouse, the home of real soccer jerseys. Whether you ride with Barcelona, Liverpool, or Brazil, we have the kit for you, all in one place and without the sketchy resellers.</p>
+            <a href="club-jerseys.html" class="btn btn-cream">Shop Club Jerseys</a>
+            <a href="national-team-jerseys.html" class="btn btn-outline-light">Shop National Teams</a>
+          </div>
+          <div class="col-md-6">
+            <img src="images/hero-jerseys.png" alt="Three soccer jerseys laid out on a green field" class="img-fluid">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Category cards ===== -->
+    <section class="home-section">
+      <div class="container">
+        <h2>Shop by Category</h2>
+        <p class="section-sub">Pick where you want to start.</p>
+        <div class="row g-4">
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 kh-card">
+            <img src="images/liverpool-home.png" class="card-img-top" alt="Red club jersey">
+            <div class="card-body">
+              <h3 class="card-title">Club Jerseys</h3>
+              <p class="card-text">Home kits from Barcelona, Liverpool, Real Madrid, Bayern Munich, and Manchester United.</p>
+            </div>
+            <div class="card-footer">
+              <a href="club-jerseys.html" class="btn btn-kh">Shop Clubs</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 kh-card">
+            <img src="images/argentina-home.png" class="card-img-top" alt="Sky blue and white striped national team jersey">
+            <div class="card-body">
+              <h3 class="card-title">National Team Jerseys</h3>
+              <p class="card-text">Support your country with kits from Brazil, Argentina, and France.</p>
+            </div>
+            <div class="card-footer">
+              <a href="national-team-jerseys.html" class="btn btn-kh">Shop Countries</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 kh-card">
+            <img src="images/man-united-away.png" class="card-img-top" alt="White away jersey with red trim">
+            <div class="card-body">
+              <h3 class="card-title">New Releases</h3>
+              <p class="card-text">The newest kits of the season, the second they drop.</p>
+            </div>
+            <div class="card-footer">
+              <a href="new-releases.html" class="btn btn-kh">See What's New</a>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Featured cards ===== -->
+    <section class="home-section alt-bg">
+      <div class="container">
+        <h2>Featured This Week</h2>
+        <p class="section-sub">Our most popular picks right now.</p>
+        <div class="row g-4">
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 kh-card">
+            <img src="images/real-madrid-home.png" class="card-img-top" alt="Real Madrid home jersey in white with gold trim">
+            <div class="card-body">
+              <h3 class="card-title">Real Madrid Home</h3>
+              <p class="card-text"><strong>$94.99</strong>. Clean white with gold details.</p>
+            </div>
+            <div class="card-footer">
+              <a href="club-jerseys.html" class="btn btn-kh">View Jersey</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 kh-card">
+            <img src="images/bayern-third.png" class="card-img-top" alt="Bayern Munich third jersey in dark gray">
+            <div class="card-body">
+              <h3 class="card-title">Bayern Munich Third</h3>
+              <p class="card-text"><strong>$94.99</strong>. Just dropped and stock is limited.</p>
+            </div>
+            <div class="card-footer">
+              <a href="new-releases.html" class="btn btn-kh">View Jersey</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card h-100 kh-card">
+            <img src="images/brazil-away.png" class="card-img-top" alt="Brazil away jersey in blue with yellow trim">
+            <div class="card-body">
+              <h3 class="card-title">Brazil Away (Sale)</h3>
+              <p class="card-text"><strong>Now $49.99</strong>. Was $84.99, sizes are going fast.</p>
+            </div>
+            <div class="card-footer">
+              <a href="sale.html" class="btn btn-kh">View Deal</a>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Why shop with us (float + list) ===== -->
+    <section class="home-section">
+      <div class="container why-box">
+        <img src="images/barcelona-home.png" alt="Blue and red striped club jersey" class="why-img">
+        <h2 class="text-start">Why Shop With KitHouse?</h2>
+        <p>Soccer is the biggest sport in the world, and fans everywhere want to wear their team's colors. The problem is that a lot of sites selling jerseys are hard to trust. KitHouse was made to fix that by putting the best club and national team kits in one place you can count on.</p>
+        <ul>
+          <li>Real kits from the biggest clubs and national teams</li>
+          <li>Adult sizes S to XXL on every jersey</li>
+          <li>Free shipping on orders over $75</li>
+          <li>Easy returns within 30 days</li>
+        </ul>
+        <p>New jerseys drop every season, and older kits move to our <a href="sale.html">Sale</a> page at lower prices. Have a question first? Send us a message on the <a href="contact.html">Contact</a> page.</p>
+      </div>
+    </section>
+
+    <!-- ===== Call to action: email sign up ===== -->
+    <section class="signup">
+      <div class="container">
+        <h2>Never Miss a Drop</h2>
+        <p>Sign up for our emails and be the first to know when new jerseys land.</p>
+        <form class="d-flex flex-column flex-sm-row gap-2">
+          <label for="signupEmail" class="visually-hidden">Email address</label>
+          <input type="email" id="signupEmail" class="form-control" placeholder="Enter your email">
+          <button type="submit" class="btn btn-kh text-nowrap">Sign Up</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Sticky footer: mt-auto pushes it to the bottom of the page ===== -->
+  <footer class="site-footer mt-auto">
+    <div class="container text-center">
+      <p>&copy; 2026 Marco Aziz, KitHouse. All rights reserved.</p>
+      <p>
+        <a href="terms.html">Terms of Service</a> |
+        <a href="privacy.html">Privacy Statement</a> |
+        <a href="contact.html">Contact Us</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JavaScript (makes the dropdown and mobile menu work) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

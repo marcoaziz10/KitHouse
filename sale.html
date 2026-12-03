@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Marco Aziz, IS117-003, Fall 2026 -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sale | KitHouse</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <!-- my styles -->
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<!-- d-flex, flex-column and min-vh-100 make the sticky footer work -->
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- ===== Header: logo, tag line, search box and cart ===== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="row align-items-center g-2">
+        <div class="col-12 col-md-5">
+          <!-- the logo takes you back to the home page -->
+          <a href="index.html" class="logo">
+            <img src="images/kithouse-logo.png" alt="KitHouse logo">
+            <span class="logo-name align-middle">KitHouse</span>
+          </a>
+          <p class="tagline">Real kits from the clubs and countries you love</p>
+        </div>
+        <div class="col-8 col-md-5">
+          <form class="d-flex">
+            <input class="form-control me-2" type="search" placeholder="Search jerseys" aria-label="Search jerseys">
+            <button class="btn btn-kh" type="button">Search</button>
+          </form>
+        </div>
+        <div class="col-4 col-md-2 text-end">
+          <span class="cart text-nowrap">&#128722; Cart (0)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Navigation bar (Bootstrap collapses it into a menu button on small screens) ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+    <div class="container">
+      <span class="menu-label d-lg-none">Menu</span>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="shop.html">All Jerseys</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="club-jerseys.html">Club Jerseys</a></li>
+              <li><a class="dropdown-item" href="national-team-jerseys.html">National Team Jerseys</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="new-releases.html">New Releases</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="sale.html">Sale</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Page banner with breadcrumbs ===== -->
+  <div class="page-banner">
+    <div class="container">
+      <h1>Sale</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Sale</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ===== Main content: section on the left, aside on the right ===== -->
+  <main class="container content">
+    <div class="row g-4">
+      <section class="col-lg-8">
+        <p class="intro">Great jerseys, better prices. The Sale page has kits from older seasons marked way down, so you can still rep your team without paying full price. Sizes are limited and once a jersey sells out it is gone for good, so do not wait too long.</p>
+        <div class="product">
+          <img src="images/liverpool-away.png" alt="Liverpool away jersey in teal with white trim" class="float-img">
+          <h2>Liverpool 2025/26 Away Jersey</h2>
+          <p class="price"><span class="old-price">$89.99</span> <span class="sale-price">Now $59.99</span></p>
+          <p>Last season's teal away kit at a way lower price.</p>
+          <ul>
+            <li>Sizes left: M, L, XL</li>
+            <li>Save $30</li>
+          </ul>
+        </div>
+
+        <div class="product">
+          <img src="images/brazil-away.png" alt="Brazil away jersey in blue with yellow trim" class="float-img float-img-right">
+          <h2>Brazil 2024 Away Jersey</h2>
+          <p class="price"><span class="old-price">$84.99</span> <span class="sale-price">Now $49.99</span></p>
+          <p>The blue Brazil away kit with yellow trim.</p>
+          <ul>
+            <li>Sizes left: S, M, L</li>
+            <li>Save $35</li>
+          </ul>
+        </div>
+
+        <div class="product">
+          <img src="images/barcelona-third.png" alt="Barcelona third jersey in cream with thin red stripes" class="float-img">
+          <h2>Barcelona 2025/26 Third Jersey</h2>
+          <p class="price"><span class="old-price">$89.99</span> <span class="sale-price">Now $54.99</span></p>
+          <p>A cream third kit with thin stripes. Sizes are limited, so get it before it is gone!</p>
+          <ul>
+            <li>Sizes left: L, XL</li>
+            <li>Save $35</li>
+          </ul>
+        </div>
+      </section>
+      <!-- ===== Sidebar ===== -->
+      <aside class="col-lg-4">
+        <div class="sidebar-box">
+          <h2>Shop by Category</h2>
+          <ul>
+            <li><a href="club-jerseys.html">Club Jerseys</a></li>
+            <li><a href="national-team-jerseys.html">National Team Jerseys</a></li>
+            <li><a href="new-releases.html">New Releases</a></li>
+            <li><a href="sale.html">Sale</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-box">
+          <h2>Size Guide</h2>
+          <ul>
+            <li>S: chest 34 to 36 in.</li>
+            <li>M: chest 38 to 40 in.</li>
+            <li>L: chest 42 to 44 in.</li>
+            <li>XL: chest 46 to 48 in.</li>
+            <li>XXL: chest 50 to 52 in.</li>
+          </ul>
+        </div>
+        <div class="sidebar-box">
+          <h2>Follow the Game</h2>
+          <!-- outside links open in a new tab -->
+          <ul>
+            <li><a href="https://www.fifa.com" target="_blank">FIFA</a></li>
+            <li><a href="https://www.premierleague.com" target="_blank">Premier League</a></li>
+            <li><a href="https://www.laliga.com/en-GB" target="_blank">LaLiga</a></li>
+            <li><a href="https://fcbayern.com/en" target="_blank">FC Bayern</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- ===== Sticky footer: mt-auto pushes it to the bottom of the page ===== -->
+  <footer class="site-footer mt-auto">
+    <div class="container text-center">
+      <p>&copy; 2026 Marco Aziz, KitHouse. All rights reserved.</p>
+      <p>
+        <a href="terms.html">Terms of Service</a> |
+        <a href="privacy.html">Privacy Statement</a> |
+        <a href="contact.html">Contact Us</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JavaScript (makes the dropdown and mobile menu work) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
